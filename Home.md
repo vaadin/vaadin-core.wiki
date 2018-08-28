@@ -1,3 +1,4 @@
-## Integration examples
+## Using with popular frameworks
 
-- #### [Vue.js](https://github.com/vaadin/vaadin-core/wiki/Vue.js-Integration)
+Go to [vaadin.com/start](https://vaadin.com/start) to find a starter projects based on various frameworks.
+- [Vue.js](https://vaadin.com/start/v10-vue)
