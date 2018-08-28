@@ -1,1 +1,0 @@
-Go to [vaadin.com/start](https://vaadin.com/start) to find a Vue.js based starter project ([direct link](https://vaadin.com/start/v10-vue)).
